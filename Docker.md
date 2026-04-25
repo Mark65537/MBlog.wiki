@@ -18,3 +18,9 @@ docker compose up --build
 docker compose exec web python manage.py migrate
 ```
 
+и вручную создать суперпользователя так как это не безопасно хранить пароль в коде
+
+```bash
+docker compose exec web python manage.py createsuperuser
+```
+
