@@ -31,3 +31,11 @@ docker compose exec web python manage.py collectstatic --noinput
 docker compose exec web python manage.py createsuperuser
 ```
 
+## Исправление ошибок
+
+если 
+
+django.db.utils.ProgrammingError: relation "django_session" does not exist web-1 
+LINE 1: ...ession_data", "django_session"."expire_date" FROM "django_se...
+
+значит миграции не применились или применились не все
