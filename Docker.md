@@ -12,6 +12,8 @@ DATABASE_URL=postgresql://postgres:postgres@db:5432/mblog_db
 docker compose up --build
 ```
 
+Все следующие команды нужно выполнять в директории проекта
+
 нужно вручную ввести
 
 ```bash
