@@ -18,6 +18,11 @@ docker compose up --build
 docker compose exec web python manage.py migrate
 ```
 
+потом добавить статику, иначе не загрузятся стили
+
+```bash
+docker compose exec web python manage.py collectstatic --noinput
+```
 и вручную создать суперпользователя так как это не безопасно хранить пароль в коде
 
 ```bash
